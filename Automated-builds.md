@@ -1,4 +1,4 @@
-### Automated builds
+### Nightly Builds via AWS EC2 
 
 We combine a few services from AWS to spin up a "build server" once a day; EC2, Auto Scaling, and Simple Notification Service. This setup was heavily inspired by [this](http://alestic.com/2011/11/ec2-schedule-instance) and [this](http://spencerboucher.com/ec2-apis/). 
 
